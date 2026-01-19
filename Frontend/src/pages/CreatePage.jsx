@@ -48,7 +48,7 @@ const CreatePage = () => {
   return (
     <div className="min-h-screen bg-black">
       <div className="container mx-auto px-4 py-8">
-        <div className="max-w-2xl ml-auto">
+        <div className="max-w-2xl ml-auto mr-auto">
           <Link to={"/"} className="btn btn-ghost mb-6">
             <ArrowLeftIcon className="size-5" />
             Back to Notes
